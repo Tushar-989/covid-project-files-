@@ -1,1 +1,1 @@
-# covid-project-files-
+Worked on analysing COVID-19 trends across Indian states and union territories using Python-based tools such as Pandas, NumPy, Matplotlib, and Seaborn. Performed data cleaning, statistical analysis, and visualization to study vaccination patterns, recovery rates, deaths, and correlations between key variables. Created comparative graphs, correlation matrices, and regional analyses to identify patterns in vaccination coverage and pandemic outcomes, gaining insights into the effectiveness of India's COVID-19 response.
